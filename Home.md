@@ -10,3 +10,5 @@ There is nothing specific here to import just:
 And make sure to build the project, run the eurekastreams-server-cas-install or 
 
 `mvn clean install`
+
+And make sure to compile using a Java 7 JRE, not just java 7 compilation compliance.
